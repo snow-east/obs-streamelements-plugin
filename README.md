@@ -62,3 +62,4 @@ Adopt one habit from the start: keep a single scene collection dedicated to the 
 StreamElements and OBS Studio are trademarks of their respective owners. OBS Streamelements Plugin is an independent integration and is not affiliated with or endorsed by either project. Behaviour of individual overlays depends on the connected StreamElements account.
 
 <!-- m:db103ce28d -->
+
